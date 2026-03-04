@@ -1,0 +1,8 @@
+git checkout --orphan new-main
+git add -A
+git commit -m "Initial commit (squashed history)"
+
+git branch -m new-main main2
+git branch -D main 
+git branch -m new-main main
+git push -f origin main
